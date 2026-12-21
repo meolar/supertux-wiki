@@ -64,4 +64,5 @@ See also
 --------
 
 -   [Icy Island](https://github.com/SuperTux/supertux/wiki/World-1)
+-   [Tropical Paradise](https://github.com/SuperTux/supertux/wiki/World-3)
 -   [Worlds](https://github.com/SuperTux/supertux/wiki/Worlds)
