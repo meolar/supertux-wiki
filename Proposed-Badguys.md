@@ -3,18 +3,6 @@ A list of badguys, planned, proposed or confirmed to be added into the game some
 Confirmed Badguys
 =================
 
-### Icy Island
-
-- Cod (big and small)
-
-### Rooted Forest
-
-- Shadow Tux
-- Rotten Ivy/Leaf
-- Vicious Snail
-- Haunted Tree
-- Zuurkling
-
 ### Tropical Paradise
 
 - Totem
@@ -56,11 +44,13 @@ Proposed Badguys
 - Bouncy Bush
 - Ghost Plant
 - Beetle
+- Zuurkling
+- Shadow Tux
 
 ### Tropical Paradise
 
 - Evil Seaweed
-- Charmeleon
+- Chameleon
 - Parrot
 - Frog/Toad
 - Snake
