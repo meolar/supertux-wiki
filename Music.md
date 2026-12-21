@@ -164,13 +164,13 @@ The music of Tropical Paradise shall start off with a more calm beach vibe getti
 
 - Beach level theme (ideally one for sunrise/-set, midday, night)
   - [ ] Midday
-  - [ ] Sunset
+  - [x] Sunset
   - [ ] Night
-- [ ] Underwater level theme
+- [x] Underwater level theme
 
 - Jungle level theme (one calm, one intense, one for temple grounds)
   - [ ] Calm (beach view)
-  - [ ] Intense (deep jungle)
+  - [x] Intense (deep jungle)
   - [ ] Temple Grounds
 
 ### Specific Themes
@@ -181,9 +181,9 @@ The music of Tropical Paradise shall start off with a more calm beach vibe getti
 - [ ] Mini boss A theme (more info must be gathered prior)
 - [ ] Mini boss B theme (more info must be gathered prior)
 - [ ] Deep Sea level theme
-- [ ] Volcano level theme
+- [x] Volcano level theme
 - [ ] Ant Hill level theme
-- [ ] Teleport Station level theme
+- [ ] Transition to World 4 level theme
 
 
 World 4 - Nolok's Mountain Peak
