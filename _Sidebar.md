@@ -4,6 +4,7 @@ Home
 * [News](https://www.supertux.org/news/)
 * [[Glossary]]
 * [[Developers]]
+* [Frequently Asked Questions](FAQ)
 * [[TODO]]
 * [[Ideas]]
 * [[Current Design Document]]
