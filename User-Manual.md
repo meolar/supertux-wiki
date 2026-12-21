@@ -7,8 +7,8 @@ SuperTux is a side-scrolling 2D platformer featuring Tux, the Linux mascot. Over
 Tux will have to make his way through many different levels, worlds and climates in order to reach and
 rescue his beloved Penny, who was captured by the evil Nolok.
 
-This document should help players to understand the features of the game at a user level
-(How to play, not how it works...)
+This document should help players to understand the features of the game at a user level - How to play,
+not how it works.
 
 See the [old wiki's user manual](http://supertux.lethargik.org/wiki/User_Manual) to see the (now outdated)
 source of some of this information.
@@ -25,43 +25,40 @@ source of some of this information.
  - Download a copy of the game [here](https://supertux.org/download.html)
  - Start it up, after installing it
  - Use the up/down arrow keys or the mouse to select **Start Game** at the main menu
- - Press the Enter key, or Left Click with the mouse
- - Press the Enter key, or click again, this time on **Story Mode**
+ - Press <kbd>Space</kbd> or <kbd>Enter</kbd>, or left click with the mouse
  
 After this, the intro cutscene should begin. Watch it, and then continue onto the section labelled
 [Gameplay](https://github.com/SuperTux/supertux/wiki/User-Manual#Gameplay) in this document.
 
 ## Gameplay
 
-Oh no! Nolok has captured Tux's girlfriend, Penny. It is now your responsibility to control Tux, and save Penny.
+Oh no! Nolok has captured Tux's girlfriend, Penny. It is now your responsibility to control Tux, avoid enemies, and save Penny.
 
-In order to do this, you need to understand how to play the game. This section of the Manual should help you.
+In order to do this, you need to understand how to play the game. This section of the Manual should help you with that.
 
-*Disclaimer: It is not currently possible to save Penny, since the game is not complete!*
+> [!IMPORTANT]
+> It is not currently possible to save Penny, since the game is not complete!
 
 ### Worldmaps
 
 ![Worldmap Image](images/icy_island_0_6_2.png)
 
-A worldmap (or world) is an island, part or a collection of islands which Tux must explore in search of Penny
-(or for some other goal). They feature levels which appear as dots/icons connected by paths.
+A worldmap (or world) is an environment, containing a collection of levels which Tux must complete.
+Levels appear as dots connected by paths. Tux must go through several worlds to find and rescue Penny.
 
-Currently, there are two [worlds](https://github.com/SuperTux/supertux/wiki/Worlds) availible in Story Mode.
+Currently, there are two [worlds](Worlds) availible in Story Mode. More worlds are being developed,
+and when completed, they will be featured in later releases of the game.
 
-In later releases, more worlds will be featured.
-
-Some other worldmaps which you can play are:
+Some other worldmaps which you can play (not part of Story Mode) are:
 
  - The Bonus Islands
  - The Halloween Island
- - The Christmas Island 
+ - The Christmas Island
 
-To play these worldmaps, check out **Contrib Levels** at the main menu:
-Start Game > Contrib Levels
+To play these worldmaps, go to the main menu and select **Contrib Levels**.
 
-There are also worldmaps availible as addons. Please see the section labelled
-[Addons](https://github.com/SuperTux/supertux/wiki/User-Manual#Addons) below
-for more information.
+There are also worldmaps availible as addons. Please see the section labeled
+[Addons](#Addons) below for more information.
 
 ### Levels
 
@@ -83,11 +80,12 @@ First, though, you need to understand the controls!
 Control |	Default mapping |	Description
 --------|-----------------|--------------------
 Left    |	Cursor Left     |	Makes Tux walk left
-Right 	 | Cursor Right    | Makes Tux walk right
+Right   | Cursor Right    | Makes Tux walk right
 Up 	    | Cursor Up       |	Enter door, activate switch
 Down    |	Cursor Down     |	Duck
 Jump    | Spacebar        |	Makes Tux jump; hold down longer to jump higher
-Action  |	Left Control    |	Varies; actions are explained [here](https://github.com/SuperTux/supertux/wiki/Actions)
+Action  |	Left Control    |	Varies; actions are explained [here](Actions)
+Pocket  | Left Shift      | Triggers the Item Pocket
 
 The "P" and "Escape" keys can be used to pause the game.
 
@@ -103,14 +101,14 @@ Tux can get hurt in a number of ways:
  - Walking into badguys
  - Being crushed by moving objects
  - Being hit by thrown objects/projectiles
- - Falling onto spikes or into lava
- - Falling down a pit
+ - Falling into spikes or into lava
+ - Falling down a pit with no bottom
  
-Usually, this will cause Tux to lose a powerup. If he has a fire, ice, air or earth powerup, he will lose his hat. If he is
-only Big Tux, he will shrink. Some things will make Tux die instantly, like falling down below the level. Powerups won't
+Usually, this will cause Tux to lose a powerup. If he has a fire, ice, air or earth powerup, he will lose that powerup. If he is
+only Big Tux, he will shrink. Some things will make Tux die instantly, like falling down an endless pit. Powerups won't
 help you here.
 
-**If he is small Tux, hurting Tux will make him die!**
+**If Tux is small, hurting him will make Tux die!**
  
 When Tux dies, it will cause him to return to the start of the level (unless he has reached a checkpoint, please see below)
 
