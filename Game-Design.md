@@ -4,28 +4,24 @@ an authoritative source; loose ideas which haven't been agreed on should be clea
 Story
 -----
 
--   [Story](Story)
--   [Characters](Characters)
--   [Worlds](Worlds)
--   [Cutscene Storyboard](Cutscene_Storyboard)
+-   [[Story]]
+-   [[Characters]]
+-   [[Worlds]]
 
 Enemies
 -------
 
--   [Badguys](Badguys)
--   [Minibosses](Minibosses)
--   [Bosses](Bosses)
--   [Nolok](Nolok)
+-   [[Badguys]]
+-   [[Bosses]]
 
 Other Stuff
 -----------
 
--   [Actions](Actions)
--   [Objects](Objects)
--   [Tiles](Tiles)
+-   [[Actions]]
+-   [[Objects]]
+-   [[Tiles]]
 -   [Map transformer](Map_transformer)
 -   [Multiplayer mode](Multiplayer_mode)
--   [Other game modes](Other_game_modes)
--   [Cheats](Cheats)
--   [User ideas](User_ideas)
--   [Rejected ideas](Rejected_ideas)
+-   [[Cheats]]
+-   [[Ideas]]
+-   [Rejected Ideas](Rejected-Ideas)
