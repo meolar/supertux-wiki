@@ -123,28 +123,25 @@ will give you one of four special powerups. If you are only Small Tux, hitting a
 which you have to get before it rolls away. The egg will also give Tux a few special abilities. See the table below for every action
 Tux can do.
 
-| Action | How to do it | Powerup Needed | Notes |
---------------------------------------------------
-| Walk | ??? | None | ??? |
-| Run | ??? | None | ??? |
-| Jump | ??? | None | ??? |
-| Swim | ??? | None | ??? |
-| Swimjump | ??? | None | ??? |
-| Climb | ??? | None | ??? |
-| Slide | ??? | None | ??? |
-| Slide Jump | None | ??? | ??? |
-| Walljump | ??? | None | ??? |
-| Duck | ??? | Egg | ??? |
-| Crawl | ??? | Egg | ??? |
-| Buttjump | ??? | Egg | ??? |
-| Backflip | ??? | Egg | ??? |
-| Fireball | ??? | Fire | ??? |
-| Iceball | ??? | Ice | ??? |
-| Glide | ??? | Air | ??? |
-| Rock-Roll | Earth | ??? | ??? |
-
-If you are Big Tux, or have a powerup, you will be able to duck by pressing and holding backflip by pressing the 
-and then jumping, and butt-jump by holding the <kbd>DOWN<\kbd> key while in the air.
+| Action     | How to do it                                                                                                          | Powerup Needed | Explanation                                     |
+|------------|-----------------------------------------------------------------------------------------------------------------------|----------------|-------------------------------------------------|
+| Walk       | Press and hold <kbd>LEFT</kbd> or <kbd>RIGHT</kbd>                                                                    | None           | Walk around                                     |
+| Run        | If walking for long enough, Tux will automatically start running                                                      | None           | Walk faster and jump a tile higher              |
+| Jump       | Press the <kbd>JUMP</kbd> key. If held down, Tux will jump higher                                                     | None           | Reach higher ground or kill some enemies        |
+| Swim       | Press <kbd>LEFT</kbd>, <kbd>RIGHT</kbd>, <kbd>UP</kbd> or <kbd>DOWN</kbd> while in water                              | None           | Move in bodies of water                         |
+| Swimjump   | Press and hold <kbd>JUMP</kbd> while swimming                                                                         | None           | Swim faster                                     |
+| Climb      | Press <kbd>UP</kbd> while near a climbable area (e.g., a ladder) and use arrow keys to move around                    | None           | Get to higher areas                             |
+| Slide      | While walking, press and hold the <kbd>DOWN</kbd> key to start sliding                                                | None           | Get down hills faster                           |
+| Slide Jump | While sliding, press the <kbd>JUMP</kbd> key                                                                          | None           | Get over large obstacles on hills               |
+| Walljump   | Jump at a walljump-able wall, and walk in the direction of the wall. You can then jump off of it                      | None           | Get to a higher area where walls are present    |
+| Duck       | Press and hold the <kbd>DOWN</kbd> key                                                                                | Egg            | Avoid obstacles from above                      |
+| Crawl      | Press <kbd>LEFT</kbd> or <kbd>RIGHT</kbd> while ducking                                                               | Egg            | Move while avoiding obstacles from above        |
+| Buttjump   | Hold down the <kbd>DOWN</kbd> key while in the air                                                                    | Egg            | Break through wooden crates and kill enemies    |
+| Backflip   | Duck, then press <kbd>JUMP</kbd>                                                                                      | Egg            | Jump backwards a tile higher                    |
+| Fireball   | Press the <kbd>ACTION</kbd> key                                                                                       | Fire Flower    | Kill enemies. Some enemies aren't harmed        |
+| Iceball    | Press the <kbd>ACTION</kbd> key                                                                                       | Ice Rosette    | Freeze/kill enemies. Some enemies aren't harmed |
+| Glide      | Hold down <kbd>JUMP</kbd> while in the air                                                                            | Air Flower     | Jump a longer distance                          |
+| Rock-Roll  | While walking, press and hold the <kbd>DOWN</kbd> key. Tux will remain in rock mode until <kbd>DOWN</kbd> is released | Rock Shroom    | Be invincible to enemies; break through metal crates |
 
 For more details on powerups, please see [Actions](https://github.com/SuperTux/supertux/wiki/Actions#Power-Ups-1).
 
@@ -165,7 +162,8 @@ Addons are sets of levels provided by the community. To install and play a new a
  - Click on the addon you wish to install
  - Watch as it downloads
  - Go back to the Main Menu (by pressing Escape, or selecting Back)
- - Go into Start Game > Contrib Levels
+ - Go into Contrib Levels
+ - Go into User Levels or Community Levels (Most addons go into the latter, but older addons might go into User Levels)
  - Select the new item(s) in this list, which you wish to play
 
 These addons are not managed by The SuperTux Team, so please do not register your issues regarding them on the SuperTux/supertux
@@ -175,7 +173,7 @@ By default the game searches for new addons in the SuperTux Team's addon repo [h
 If you wish to submit a new addon to the repo, please make an issue or pull request there.
 
 If you would rather change the addon repo which the game looks for new addons in, you can start the game with the repository-url
-argument specified: ```supertux2 --repository-url URL```
+argument specified: `supertux2 --repository-url URL`
 
 **WARNING: THIS IS NOT RECOMMENDED BY THE SUPERTUX TEAM!**
 
@@ -189,5 +187,3 @@ information about most objects in the game here.
 
 If you have paid for SuperTux, you have been ripped off. SuperTux is
 available for free download at [supertux.org](https://www.supertux.org/download.html).
-
-[Category:For Users](Category:For_Users "wikilink")
