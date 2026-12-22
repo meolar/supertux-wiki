@@ -10,7 +10,7 @@ command line on UNIX-like systems.
 
   - C++ compiler (a recent version of GCC or Clang)
   - A GNU Binutils equivalent
-  - A Shell
+  - A shell terminal
   - Common POSIX command line tools
 
 - CMake 2.6 or later
