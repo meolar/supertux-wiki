@@ -54,22 +54,24 @@ Ducking
 
 ![](images/actions/action-duck.gif)
 
-Ducking can be used to slide down small, one tile high holes as big Tux or to avoid projectiles
-which are shot one tile above ground.
+Ducking can be used to avoid projectiles which are shot one tile above the ground. To duck, hold down the <kbd>DOWN</kbd> key.
 
 Carrying
 --------
 
 ![](images/actions/action-climb.gif)
 
-Walking into or standing next to [carriable objects](https://github.com/SuperTux/supertux/wiki/Objects#Carriables)
+Walking into or standing next to [carriable objects](Objects#Carriables)
 while holding the <kbd>ACTION</kbd> key allows Tux to carry the object around. Releasing the <kbd>ACTION</kbd> key while walking results
 in Tux throwing the object. Doing so while standing still results in Tux simply dropping the object right next to him.
+
+If the <kbd>UP</kbd> key is held while releasing the object, it will be thrown upwards. In the same way, holding <kbd>DOWN</kbd> when
+dropping will throw the object downwards.
 
 Climbing
 --------
 
-If Tux is touching a climbable surface (such as a ladder, rope, etc.), by pressing UP he may climb it. Tux can then
+If Tux is touching a climbable surface (such as a ladder, rope, etc.), by pressing <kbd>UP<\kbd> he may climb it. Tux can then
 press the <kbd>UP</kbd>, <kbd>DOWN</kbd>, <kbd>RIGHT</kbd> and <kbd>LEFT</kbd> keys to move around in the climbable area. Tux may be released from climbing mode
 by pressing the <kbd>JUMP</kbd> key.
 
@@ -78,7 +80,7 @@ Buttjump
 
 ![](images/actions/action-buttjump.gif)
 
-A buttjump allows Tux to crush boxes from above and destroy some badguys that cannot be harmed
+A buttjump allows Tux to crush wooden crates from above and destroy some badguys that cannot be harmed
 by a normal jump. To perform the buttjump, jump and hold down the <kbd>DOWN</kbd> key while in the air.
 
 It takes Tux a small amount of time to jump back onto his feet upon touching the ground.
@@ -106,7 +108,7 @@ Sliding
 ![](images/actions/action-slide.gif)
 
 While Tux is running, the player can press the <kbd>DOWN</kbd> key and slide. While sliding, Tux will get on his
-belly and slide speedy down hilly terrain. Terrain that is formed like a ramp allows Tux to make
+belly and slide speedily down hilly terrain. Terrain that is formed like a ramp allows Tux to make
 large jumps, which would be impossible without the slide action. While sliding downhill Tux will defeat
 most enemies in his path, however enemies such as Snowman, Mr. Tree, and Spiky are not defeated and
 instead will harm Tux.
