@@ -515,7 +515,7 @@ Tux should twirl and do a happy little thumbs up while the level ending is playi
 **Scripting events based off of a time of day**
 
 There should be support for adding scripts that only happen if the player is playing at a certain time of day. Possibly
-a variable in Squirrel Scripting, `time-of-day`. It could work in 24-hour, and return something like this: 1234, 0952,
+a variable in Squirrel Scripting, `time_of_day()`. It could work in 24-hour, and return something like this: 1234, 0952,
 1602, etc.
 
 **After-a-while easter eggs/Idle-Graphics**
