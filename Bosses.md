@@ -79,7 +79,16 @@ the root.
 
 # Planned Bosses
 
-## Toucan
+## Toucan and Master Totem
+
+<details>
+  <summary>Concept Art</summary>
+
+![](images/totem_boss_concept.png)
+![](images/toucan_boss_concept_gameplay.png)
+![](images/toucan_boss_design.png)
+![](images/toucan_boss_concept2.png)
+</details>
 
 The large and imposing **Toucan**, accompanied by his **Master Totems**, rules over the tropical temples and
 is the end boss of [Tropical Paradise](World-3).
