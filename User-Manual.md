@@ -1,7 +1,4 @@
-![](https://github.com/SuperTux/data/blob/master/images/creatures/tux/big/stand-0.png)
-![](images/Logo.png "Logo.png")
-![](https://github.com/SuperTux/data/blob/master/images/creatures/nolok/walk-0.png)
-![](https://github.com/SuperTux/data/blob/master/images/creatures/penny/penny.png) 
+![SuperTux Title Image](images/supertux_title.png)
 
 SuperTux is a side-scrolling 2D platformer featuring Tux, the Linux mascot. Over the course of the game,
 Tux will have to make his way through many different levels, worlds and climates in order to reach and
@@ -10,13 +7,13 @@ rescue his beloved Penny, who was captured by the evil Nolok.
 This document should help players to understand the features of the game at a user level - How to play,
 not how it works.
 
-See the [old wiki's user manual](http://supertux.lethargik.org/wiki/User_Manual) to see the (now outdated)
+See the [old wiki's user manual](https://web.archive.org/web/20221128160946/http://supertux.lethargik.org/wiki/User_Manual) to see the (now outdated)
 source of some of this information.
 
 # Contents
-  1. [Getting Started](https://github.com/SuperTux/supertux/wiki/User-Manual#Getting-Started)
-  2. [Gameplay](https://github.com/SuperTux/supertux/wiki/User-Manual#Gameplay)
-  3. [Addons](https://github.com/SuperTux/supertux/wiki/User-Manual#Addons)
+  1. [Getting Started](#getting-started)
+  2. [Gameplay](#gameplay)
+  3. [Addons](#addons)
 
 ---
 
@@ -28,7 +25,7 @@ source of some of this information.
  - Press <kbd>Space</kbd> or <kbd>Enter</kbd>, or left click with the mouse
  
 After this, the intro cutscene should begin. Watch it, and then continue onto the section labelled
-[Gameplay](https://github.com/SuperTux/supertux/wiki/User-Manual#Gameplay) in this document.
+[Gameplay](#gameplay) in this document.
 
 ## Gameplay
 
@@ -58,7 +55,24 @@ Some other worldmaps which you can play (not part of Story Mode) are:
 To play these worldmaps, go to the main menu and select **Contrib Levels**.
 
 There are also worldmaps availible as addons. Please see the section labeled
-[Addons](#Addons) below for more information.
+[Addons](#addons) below for more information.
+
+### Controls
+
+Control |	Default mapping |	Description
+--------|-----------------|--------------------
+Left    |	Cursor Left     |	Makes Tux walk left
+Right   | Cursor Right    | Makes Tux walk right
+Up 	    | Cursor Up       |	Enter doors or activate switches
+Down    |	Cursor Down     |	Duck
+Jump    | Spacebar        |	Makes Tux jump; hold down longer to jump higher
+Action  |	Left Control    |	Varies; actions are explained [here](Actions)
+Pocket  | Left Shift      | Triggers the Item Pocket
+
+The <kbd>P</kbd> and <kbd>Escape</kbd> keys can be used to pause the game.
+
+To change the controls, go to Options > Setup Keyboard.
+Select the control you wish to change, and click the key you wish to assign it to.
 
 ### Levels
 
@@ -67,30 +81,9 @@ There are also worldmaps availible as addons. Please see the section labeled
 A level is an area of a worldmap which Tux must traverse.
 To "win" in a level, Tux must pass through a finish area, often marked by a set of poles.
 
-Levels are filled with badguys, out to stop Tux's progress, and item boxes, which provide a way for Tux to collect coins
+Levels are filled with badguys, out to stop Tux's progress, and bonus blocks, which provide a way for Tux to collect coins
 and powerups. They are also filled with puzzles, difficult jumps, coins to collect and other objects which Tux can interact
 with.
-
-First, though, you need to understand the controls!
-
----
-
-### Controls
-
-Control |	Default mapping |	Description
---------|-----------------|--------------------
-Left    |	Cursor Left     |	Makes Tux walk left
-Right   | Cursor Right    | Makes Tux walk right
-Up 	    | Cursor Up       |	Enter door, activate switch
-Down    |	Cursor Down     |	Duck
-Jump    | Spacebar        |	Makes Tux jump; hold down longer to jump higher
-Action  |	Left Control    |	Varies; actions are explained [here](Actions)
-Pocket  | Left Shift      | Triggers the Item Pocket
-
-The "P" and "Escape" keys can be used to pause the game.
-
-To change the controls, go to Options > Setup Keyboard.
-Select the control you wish to change, and click the key you wish to assign it to.
 
 Unfortunately, it's not as simple as just running and jumping freely through levels:
 
@@ -112,7 +105,7 @@ help you here.
  
 When Tux dies, it will cause him to return to the start of the level (unless he has reached a checkpoint, please see below)
 
-But don't worry, Tux can find items in the levels, to help him overcome these adversaries:
+But don't worry, Tux can find items in the levels to help him overcome these adversaries:
 
 ---
 
@@ -121,13 +114,37 @@ But don't worry, Tux can find items in the levels, to help him overcome these ad
 Throughout a level, several special objects like trampolines, doors and switches which Tux can interact with can be found.
 The most common object is the item boxes which contains valuable items, such as coins and powerups.
 
-For more details on objects, please see [Objects](https://github.com/SuperTux/supertux/wiki/Objects).
+For more details on objects, please see [Objects](Objects).
 
 ### Powerups
 
-Powerups can be found in bonus blocks and on the ground. Most are eggs, which will allow you to backflip by pressing down then
-jumping and butt-jumping by jumping then pressing down. If you already have an egg, hitting an item box containing a powerup
-will give you one of four special flowers.
+Powerups can be found in bonus blocks and on the ground. If you already have an egg, hitting a bonus block containing a powerup
+will give you one of four special powerups. If you are only Small Tux, hitting a bonus block with a powerup will only release an egg,
+which you have to get before it rolls away. The egg will also give Tux a few special abilities. See the table below for every action
+Tux can do.
+
+| Action | How to do it | Powerup Needed | Notes |
+--------------------------------------------------
+| Walk | ??? | None | ??? |
+| Run | ??? | None | ??? |
+| Jump | ??? | None | ??? |
+| Swim | ??? | None | ??? |
+| Swimjump | ??? | None | ??? |
+| Climb | ??? | None | ??? |
+| Slide | ??? | None | ??? |
+| Slide Jump | None | ??? | ??? |
+| Walljump | ??? | None | ??? |
+| Duck | ??? | Egg | ??? |
+| Crawl | ??? | Egg | ??? |
+| Buttjump | ??? | Egg | ??? |
+| Backflip | ??? | Egg | ??? |
+| Fireball | ??? | Fire | ??? |
+| Iceball | ??? | Ice | ??? |
+| Glide | ??? | Air | ??? |
+| Rock-Roll | Earth | ??? | ??? |
+
+If you are Big Tux, or have a powerup, you will be able to duck by pressing and holding backflip by pressing the 
+and then jumping, and butt-jump by holding the <kbd>DOWN<\kbd> key while in the air.
 
 For more details on powerups, please see [Actions](https://github.com/SuperTux/supertux/wiki/Actions#Power-Ups-1).
 
