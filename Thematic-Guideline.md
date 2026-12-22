@@ -98,7 +98,7 @@ This section must yet be discussed in more detail but there are certain aspects 
 
 * Is weaponry allowed? To which extent? Are swords good? How realistic can the violence in the game become?
 
-> "no, no weaponry at all, for tons of reasons. Yougner audience, cartoon violence, unmatching spirit of Tux being non-violent
+> "no, no weaponry at all, for tons of reasons. Younger audience, cartoon violence, unmatching spirit of Tux being non-violent
   (not even Noloks hits anyone). All violence should be as unrealistic as possible. Spitting fire bullets and melting snow isn't
   that bad. Killing enemies with swords and blades is waaaaay too realistic. Seeing enemies burn very briefly, with no pain sound,
   would be a bit off-limits, but not enough to be worth complaining about imo." - Semphris
@@ -106,5 +106,3 @@ This section must yet be discussed in more detail but there are certain aspects 
 > "100% agree. You may count the new ghost tree death animation too violent? I mean its face explodes into small pieces leaving
   behind an empty husk and all its branches plus roots break apart. Though due to the more eerie nature of the corrupted forest
   this might get a pass." - RustyBox
-
-<Category:Design>
