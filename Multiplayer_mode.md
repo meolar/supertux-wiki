@@ -19,6 +19,4 @@ I can see two ways to do this:
 1.  Players have to complete the whole level, no new levels until the level has been completed by at least one player
 2.  When a player dies, the next player starts where the last player died.
 
-Michael Lubker (zratchet), who helped with some of the original Milestone 2/onward concepts, is working on designing [Super Tux Smash](Super_Tux_Smash "wikilink"), a multiplayer mod.
-
-<Category:Design>
+Michael Lubker (zratchet), who helped with some of the original Milestone 2/onward concepts, is working on designing Super Tux Smash, a multiplayer mod.
