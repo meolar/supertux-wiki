@@ -386,6 +386,9 @@ Flying snowball equivalent for Tropical Paradise.
 ### I#107: Spider
 A tarantulas going up and down
 
+### I#269: Tikitchokwe
+A badguy wearing a mask that send fireballs on Tux.
+
 ### I#108: Tumbleweed
 ![](images/Tumbleweed.png)
 
@@ -738,6 +741,12 @@ Any bad guy pirate with a sword also be fun to the milestone 2.
 
 > "Foudre: yer idea be seconded Me hearties, I bein' with ya, matey. Shiver me timbers, I've dreamed of this since M1,
   aargh. Cap'n snopwball be here! (Also, see [Water World](#water-world))"
+
+### I#270: Flying Badguy
+
+In SuperTux there was the idea of some flying badguy that if killed just loses his ability to fly and becomes
+a walking BG. (Rip out his wings, pop his baloon, pull his goggles, etc.) A airborn BG that just flies left/right or
+even is stationary could be used to jump on to cross a river or as moving obstacle.
 
 ### I#152: Giant Spider
 
@@ -1355,7 +1364,7 @@ Maybe Tux Could ride a seal like Mario rides Yoshi! that would be fun.
 
 Rotatable platforms! Like moving platforms, except they can rotate.
 
-Ability to move platforms without a fixed path. Something like: platform.move(x, y, speed). An optional -like scripting
+Ability to move platforms without a fixed path. Something like: platform.move(x, y, speed). An optional turtle-like scripting
 interface would be good, on the other hand it could be overkill.
 
 Platforms that detect whether Tux is standing on them and only start moving once Tux is on them. And it could even change
@@ -1409,7 +1418,7 @@ how many and when a specific number is reached a door on the world map opens...
 
 ### I#247: Cheats
 
-Tux wears a little party hat when you type “tux rocks”. When you type “snowballs”, tux shakes his head. When you type
+Tux wears a little party hat when you type “tux rocks”. When you type “iddqd”, tux shakes his head. When you type
 the name of a specific badguy, Tux looks like that badguy.
 
 > "Pointless, useless, and we already have useful cheats." - Some Person 14:29, 17 March 2008 (UTC)
@@ -1512,7 +1521,7 @@ A playable alternative character, maybe a secret character that can only be play
 character by winning something or doing some impressive feat.
 
 He is quite the opposite of Tux with a complete different personality, instead of a cute little hero, this guy is an antihero
-(like Spawn or Batman), hes eye glows green or something, he puts everything in its path on fire and make the level a living
+(like Spawn or Batman), his eye glows green or something, he puts everything in its path on fire and make the level a living
 inferno, he's very fast, strong, malicious, fearful and aggressive. Annihilating anything in his path, leaving only a trail of
 destruction behind. Maybe he could be a sorcerer and have vast powers of magic, maybe a spell wand. A real badass that roars
 like a tiger, arrr!
