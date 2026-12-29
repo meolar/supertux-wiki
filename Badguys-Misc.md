@@ -1,19 +1,17 @@
-## Miscellaneous Badguys of SuperTux
+# Miscellaneous Badguys of SuperTux
 
 
 This page shall describe all enemies, old and new, that can appear in all worlds in as much detail as possible.
 
-Note: For some badguys, we still need to settle down on proper names (e.g. *Cannon* or *Dispenser*).
+> ***Note:** For some badguys, we still need to settle down on proper names (e.g. *Cannon* or *Dispenser*).*
 
 
-Mr. Bomb
-========
+## Mr. Bomb
 
 ![](img/badguy/icons/mr_bomb.gif)
 
-The base behavior of Mr. Bomb is walking around forward but turns around when reaching the edge. When hit he doesn't
-get squished, but knocked out and his fuse starts burning. While the fuse is burning he doesn't move, but instead can
-be carried around like an iceblock.
+Mr. Bomb walks around like Mrs. Snowball. When hit he doesn't get squished, instead gets knocked out and his fuse starts burning.
+While the fuse is burning he doesn't move, but instead can be carried around like an iceblock.
 
 After ~5 seconds he then explodes, killing nearby badguys as well. The presence of other Mr. Bombs during explosion
 may cause a chain reaction of explosions. He also explodes if he is hit by one of Tux's fireballs, but if hit by an
@@ -29,19 +27,16 @@ iceball, he freezes without exploding.
 ### Comments
 
 > Grumbel: "Time to explosion is too short, blinking
-> doesn't signal time to explosion well enough, making it almost
-> impossible to carry it around to do anything. Fuse doesn't actually
-> burn when activated."
+  doesn't signal time to explosion well enough, making it almost
+  impossible to carry it around to do anything. Fuse doesn't actually
+  burn when activated."
 
-
-Short Fuse
-==========
+## Short Fuse
 
 ![](img/badguy/icons/shortfuse.gif)
 
-Short Fuse is a small version of Mr. Bomb, who most commonly approaches Tux in groups. Since their fuse is so short they
-will "pop" immediately upon contact. They however are non-lethal to Tux and only work to either distract him and throw
-him back or push him into other obstacles.
+Short Fuse is a small version of Mr. Bomb. Since their fuse is so short they will 'pop' immediately upon contact. They however are
+non-lethal to Tux and only work to either distract him and throw him back or push him into other obstacles.
 
 | Property       | Status |
 |----------------|--------|
@@ -51,8 +46,7 @@ him back or push him into other obstacles.
 | Freezable      | no     |
 
 
-Haywire
-=======
+## Haywire
 
 ![](img/badguy/icons/haywire.gif)
 
@@ -72,8 +66,8 @@ for a very short moment (fraction of a second). When shot with a fireball Haywir
 ### Comments
 
 > Grumbel: "Visually not distinct enough. Sound
-> effects terrible. Behaviour change when jumped uppon not dangerous
-> enough. See [Concept Art](images/Milestone2-sprites.png)."
+  effects terrible. Behaviour change when jumped uppon not dangerous
+  enough. See [Concept Art](images/Milestone2-sprites.png)."
 
 
 Gold Bomb
@@ -81,7 +75,8 @@ Gold Bomb
 
 ![](img/badguy/icons/gold_bomb.gif)
 
-The Gold Bomb has the same behavior as *Mr. Bomb*. The only difference being that upon exploding 10 coins will drop.
+The Gold Bomb has the same behavior as Mr. Bomb, but when Tux approaches, Gold Bomb will start to run away.
+When it reaches a cliff or a wall, it stays still. It will also drop 10 coins when exploded.
 
 | Property       | Status |
 |----------------|--------|
@@ -91,13 +86,12 @@ The Gold Bomb has the same behavior as *Mr. Bomb*. The only difference being tha
 | Freezable      | yes    |
 
 
-Skydive
-=======
+## Skydive
 
 ![](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/skydive/skydive-0.png)
 
 A Skydive is a bomb in the shape of a fish that is usually carried around and dropped by
-*[Owl](https://github.com/SuperTux/supertux/wiki/Badguys-Forest#Owl)* but can also spawn from droppers.
+*[Owl](Badguys-World-2#Owl)* but can also spawn from droppers.
 
 They fall down to the ground once dropped and explode.
 
@@ -109,8 +103,7 @@ They fall down to the ground once dropped and explode.
 | Freezable      | no     |
 
 
-Flame
-=====
+## Flame
 
 ![](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/flame/flame-0.png)
 ![](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/flame/iceflame.png)
@@ -119,7 +112,7 @@ Flame
 Flames are glowing spheres that rotate around in a circle at a set radius, hurting Tux when he gets too close. They are
 usually found in castles.
 
-Flames are mostly indestructible. However, while only the ghost flame variant is fully indestructible the normal flame can
+Flames are mostly indestructible. However, while only the ghost flame variant is fully indestructible, the normal flame can
 be destroyed with an ice ball and the ice flame variant with a fire ball. 
 
 | Property       | Status |
@@ -130,8 +123,7 @@ be destroyed with an ice ball and the ice flame variant with a fire ball.
 | Freezable      | varied |
 
 
-Cannon (dispenser)
-==================
+## Cannon (dispenser)
 
 ![](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/dispenser/cannon_middle.png)
 ![](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/dispenser/dropper.png)
@@ -153,14 +145,13 @@ Despite its cannon form, there also exists a dropper and invisible variant.
 ### Comments
 
 > Grumbel: "Overly complicated and configurable. It
-> should focus on one thing and doing it well (i.e. shooting
-> snowballs) instead of doing everything and than some. Might be best
-> to discard the current `Dispenser` class and replace it with a Canon
-> class."
+  should focus on one thing and doing it well (i.e. shooting
+  snowballs) instead of doing everything and than some. Might be best
+  to discard the current `Dispenser` class and replace it with a Cannon
+  class."
 
 
-Ispy
-====
+## Ispy
 
 ![Ispy](https://github.com/SuperTux/supertux/blob/master/data/images/objects/ispy/i-idle.png)
 
@@ -174,9 +165,56 @@ will activate a mechanism, like a door closing or a trap activating.
 | Burnable       | no     |
 | Freezable      | no     |
 
+## Crusher
 
-List of miscellaneous badguys as of SuperTux 0.6.2
--------------------------------------------------
+![](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/crusher/krush_ice_hit.png)
+![](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/crusher/krush_rock_hit.png)
+
+<details>
+  <summary>Concept Art</summary>
+
+![](images/Icecrusher-concept-art.png)
+</details>
+
+Crushers are enemies that are attached to the ceiling or walls. When Tux gets close enough, they will attempt
+to crush Tux into the nearest wall or floor. After they hit a wall, they slowly move back to their previous position.
+On this "return trip", Tux may safely climb on top of them and hitch a ride. When in their resting position, their eyes follow Tux.
+
+There are two kinds of Crushers, differentiated by their size: Krush (2x2) and Krosh (4x4). Krosh can
+crush through Metal Bricks, while Krush cannot.
+
+### Size Proposal
+
+It has been suggested that other sizes of Crushers be added in addition to Krush and Krosh: Krish (1x1), Kresh (3x3),
+and Krash (5x5).
+
+| Property       | Status |
+|----------------|--------|
+| Squishable     | no     |
+| Buttjumpable   | no     |
+| Burnable       | no     |
+| Freezable      | no     |
+
+
+## Stalactite
+
+![](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/stalactite/stalactite_ice.png)
+![](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/stalactite/stalactite_rock.png)
+
+Stalactites are upside-down spikes found on the ceiling. When Tux gets close enough to one of them,
+it will will fall down, thus hurting Tux or any enemies that are below it. Before falling, Stalactites will
+shake as a visual cue that they are about to fall.  
+Stalactites can be triggered by being shot with a fireball. They will also freeze any freezable enemies that
+they fall on.
+
+| Property       | Status |
+|----------------|--------|
+| Squishable     | no     |
+| Buttjumpable   | no     |
+| Burnable       | yes (if it is an ice stalactite) |
+| Freezable      | no     |
+
+## List of miscellaneous badguys as of SuperTux 0.6.2
 
 -   Mr. Bomb
 -   Shortfuse
@@ -187,21 +225,11 @@ List of miscellaneous badguys as of SuperTux 0.6.2
 -   Cannon
 -   Ispy
 
-List of miscellaneous badguys in SuperTux 0.1.3
-----------------------------------------------
-
--   Mr. Bomb
--   Flame
-
 ---
 
 See also
 --------
 
--   [Milestone 2 Design Document/Enemies](http://supertux.lethargik.org/wiki/Milestone_2_Design_Document/Enemies)
--   [Proposed Badguys](https://github.com/SuperTux/supertux/wiki/Current-Design-Document)
--   [Concept Art](https://github.com/SuperTux/supertux/wiki/Concept-Art)
--   [Bosses](https://github.com/SuperTux/supertux/wiki/Bosses)
--   [Worlds](https://github.com/SuperTux/supertux/wiki/Worlds)
-
-<Category:Badguy>
+-   [Badguys](Badguys)
+-   [Bosses](Bosses)
+-   [Worlds](Worlds)
