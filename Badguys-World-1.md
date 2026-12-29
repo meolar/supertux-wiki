@@ -256,56 +256,6 @@ pop out of their sleepyhole and behave just like any other Crystallo.
 | Freezable      | no     |
 
 
-Ice Crusher
-===========
-
-![](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/crusher/krush_ice_hit.png)
-![](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/crusher/krosh_ice_hit.png)
-<details>
-  <summary>Concept Art</summary>
-
-![](images/Icecrusher-concept-art.png)
-</details>
-
-Ice Crushers are enemies that are attached to the ceiling or walls. When Tux gets close enough, they will attempt
-to crush Tux into the nearest wall or floor. After they hit a wall, they slowly move back to their previous position.
-On this “return trip”,
-Tux may safely climb on top of them and hitch a ride. When in their resting position, their eyes shall follow Tux.
-
-There are two kinds of Ice Crushers, differentiated by their size: Krush (2x2 tiles) and Krosh (4x4 tiles). Krosh can
-crush through Metal Bricks, while Krush cannot.
-
-### Size Proposal
-It has been suggested that other sizes of Crushers be added in addition to Krush and Krosh: Krish (1x1), Kresh (3x3),
-and Krash (5x5).
-
-| Property       | Status |
-|----------------|--------|
-| Squishable     | no     |
-| Buttjumpable   | no     |
-| Burnable       | no     |
-| Freezable      | no     |
-
-
-Stalactite
-==========
-
-![](https://github.com/SuperTux/supertux/blob/master/data/images/creatures/stalactite/stalactite_ice.png)
-
-Stalactites are little upside-down spikes found on the ceiling. When Tux gets close enough to one of them,
-it will will fall down, thus hurting Tux or any enemies that are below it. Before falling, Stalactites will
-shake as a visual cue that they are about to fall.  
-Stalactites can be triggered by being shot with a fireball. They will also freeze any freezable enemies that
-they fall on.
-
-| Property       | Status |
-|----------------|--------|
-| Squishable     | no     |
-| Buttjumpable   | no     |
-| Burnable       | yes    |
-| Freezable      | no     |
-
-
 Yeti
 ====
 
