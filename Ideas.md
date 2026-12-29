@@ -2,7 +2,7 @@
 > This article may contain **outdated and incorrect information** and is in the process of being updated.
 >
 
-This is a list of ideas that need more discussion/polishing before they are ready to consider, and some may never
+This is a list of ideas that need more discussion/polishing before they are ready to consider, and may never
 see the light of day. However, these features could be added to SuperTux at some point in the future, if somebody is
 willing to put in the work and maintain it.
 
@@ -24,16 +24,6 @@ to SuperTux no matter what
 6. [Powerups](https://github.com/SuperTux/supertux/wiki/Ideas#Powerups)
 7. [Objects](https://github.com/SuperTux/supertux/wiki/Ideas#Objects)
 8. [Other Ideas](https://github.com/SuperTux/supertux/wiki/Ideas#Other-Ideas)
-
-Total Number of All Ideas (Rejected, Implemented, Active): **268**
-
-Total Number of Active Ideas: **209**
-
-Total Number of Implemented Ideas: **43**
-
-Total Number of Rejected Ideas: **16**
-
-*Ideas stats last updated 1 Nov 2026. Stats may not be completely accurate.*
 
 ## Story
 
